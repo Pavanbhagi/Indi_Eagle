@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Master - All-in-One PDF Tools</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">PDF<span>Master</span></div>
+        <ul class="nav-links">
+            <li><a href="#">Merge</a></li>
+            <li><a href="#">Compress</a></li>
+            <li><a href="#">Convert</a></li>
+            <li class="btn-login">Login</li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Every tool you need to work with PDFs in one place</h1>
+        <p>Every tool you need to use PDFs, at your fingertips. All are 100% FREE and easy to use!</p>
+    </header>
+
+    <main class="container">
+        <div class="tools-grid">
+            <div class="tool-card" onclick="openTool('merge')">
+                <div class="icon blue">📚</div>
+                <h3>Merge PDF</h3>
+                <p>Combine PDFs in the order you want with the easiest PDF merger available.</p>
+            </div>
+
+            <div class="tool-card" onclick="openTool('img-to-pdf')">
+                <div class="icon red">🖼️</div>
+                <h3>JPG to PDF</h3>
+                <p>Convert JPG, PNG, BMP, GIF and TIFF images to PDF in seconds.</p>
+            </div>
+
+            <div class="tool-card" onclick="openTool('word-to-pdf')">
+                <div class="icon light-blue">📝</div>
+                <h3>Word to PDF</h3>
+                <p>Make DOC and DOCX files easy to read by converting them to PDF.</p>
+            </div>
+
+            </div>
+    </main>
+
+    <div id="tool-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeTool()">&times;</span>
+            <h2 id="modal-title">Tool Name</h2>
+            <div class="drop-zone" id="drop-zone">
+                <p>Drop your files here or click to upload</p>
+                <input type="file" id="fileInput" hidden>
+                <button class="btn-main" onclick="document.getElementById('fileInput').click()">Select Files</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
